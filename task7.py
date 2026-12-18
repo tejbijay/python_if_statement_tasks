@@ -1,4 +1,7 @@
-
+'''
+Task 7.
+Write a program to check whether a number lies between 10 and 50 (inclusive).
+'''
 
 
 

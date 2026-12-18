@@ -1,4 +1,7 @@
-
+'''
+Task 9.
+Write a program to validate whether an email ends with '@gmail.com'.
+'''
 
 
 

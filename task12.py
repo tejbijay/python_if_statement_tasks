@@ -1,3 +1,10 @@
+'''
+Task 12.
+Write a program where if the total shopping bill is greater than 1000, apply a
+10% discount and print the final amount.
+'''
+
+
 shopping_bill = float(input("Please enter your shopping bill amount: "))
 
 

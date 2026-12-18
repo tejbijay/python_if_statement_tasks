@@ -1,3 +1,13 @@
+'''
+Task 13.
+Write a Python program to create a simple calculator that takes two numbers
+(num1 and num2) and an operator (+, −, ×, ÷)
+as input from the user. Perform the corresponding operation based on the given
+operator using elif statements.
+Note: Handle division by zero appropriately.
+
+'''
+
 first_number = input("Enter first number: ")
 second_number = input("Enter second number: ")
 

@@ -1,6 +1,8 @@
-
-
-
+'''
+Task 6.
+Write a program that inputs a student's marks and prints
+'Pass' if marks are 40 or more, otherwise prints 'Fail'.
+'''
 
 
 marks = int(input("Please enter the mark obtained by a student : "))

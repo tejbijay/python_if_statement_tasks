@@ -1,4 +1,11 @@
+'''
+Task 17.
+Write a program that takes three sides of a triangle and checks whether
+the sides can form a valid triangle.
+Note: A triangle is valid if the sum of any two sides is greater than the
+third side.
 
+'''
 
 
 side_1 = float(input("Enter a side 1: "))

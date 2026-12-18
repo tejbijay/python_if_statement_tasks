@@ -1,3 +1,10 @@
+'''
+Task 10.
+Write a program to input two numbers and print which one isgreater.
+If both are equal, print that they are equal.
+'''
+
+
 first_number = float(input("Please enter first number: "))
 second_number = float(input("Please enter second number: "))
 
