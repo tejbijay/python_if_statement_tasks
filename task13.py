@@ -11,9 +11,9 @@ Note: Handle division by zero appropriately.
 first_number = input("Enter first number: ")
 second_number = input("Enter second number: ")
 
-if first_number.isdigit() and second_number.isdigit():
-    first_number = int(first_number)
-    second_number = int(second_number)
+if first_number.replace("-", "", 1).replace(".", "", 1).isdigit() and second_number.replace("-", "", 1).replace(".", "", 1).isdigit():
+    first_number = float(first_number)
+    second_number = float(second_number)
 
     print("******************************************")
 
